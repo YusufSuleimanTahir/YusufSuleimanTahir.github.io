@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>News · Yusuf Suleiman Tahir, PhD</title>
+<meta name="description" content="News from Yusuf Suleiman Tahir, PhD: papers, code releases, systems in use and career steps, newest first.">
+<link rel="canonical" href="https://yusufsuleimantahir.github.io/news/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="News · Yusuf Suleiman Tahir, PhD">
+<meta property="og:description" content="News from Yusuf Suleiman Tahir, PhD: papers, code releases, systems in use and career steps, newest first.">
+<meta property="og:url" content="https://yusufsuleimantahir.github.io/news/">
+<meta property="og:image" content="https://yusufsuleimantahir.github.io/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&amp;family=Libre+Franklin:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FAF8F3}
+a{color:#1F4D3A}a:hover{color:#163828}
+.site{background:#FAF8F3;color:#1A1A1A;font-family:'EB Garamond',serif;font-size:20px;line-height:1.5;font-variant-numeric:oldstyle-nums;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+.site *{box-sizing:border-box}
+:where(.site) p{margin:0}
+.site-in{padding:0 32px}
+.site a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.wrap{max-width:1210px;margin:0 auto;padding-left:96px}
+.measure{max-width:1060px}
+.sc{font-variant-caps:all-small-caps;letter-spacing:.04em}
+.bar,.label,.num,.badge,.thumb,.btn,.date,.tools,.foot,.stat-l,.bib,.quiet-links,.frame{font-family:'Libre Franklin',sans-serif;font-variant-numeric:lining-nums}
+
+/* top bar */
+.bar{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:26px 0;border-bottom:1px solid #DDD7CB;font-size:16px;line-height:1.5}
+.site .bar a{text-decoration:none}
+.bar-name{color:#1A1A1A;font-weight:500}
+.bar-links{display:flex;align-items:center;gap:14px;list-style:none;margin:0;padding:0}
+.bar-links a{color:#1A1A1A;padding-bottom:4px;border-bottom:2px solid transparent}
+.bar-links a:hover,.bar-name:hover{color:#163828}
+.bar-links a[aria-current]{color:#1F4D3A;border-bottom-color:#E4EDE7}
+.dot{color:#6B6862}
+.menu-btn{display:none;align-items:center;min-height:44px;padding:0 16px;border:1px solid #DDD7CB;border-radius:0;background:transparent;color:#1A1A1A;font:500 16px/1 'Libre Franklin',sans-serif;cursor:pointer}
+.menu-btn:hover{border-color:#1F4D3A}
+.menu-panel{display:none;list-style:none;margin:0;padding:0;font-family:'Libre Franklin',sans-serif;font-size:16px}
+.menu-panel a{display:flex;align-items:center;min-height:48px;color:#1A1A1A;border-bottom:1px solid #DDD7CB}
+.site .menu-panel a{text-decoration:none}
+.menu-panel a[aria-current]{color:#1F4D3A}
+
+/* labels and hanging numbers */
+.label{font-size:15px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:#4A4844;line-height:1.5;margin:0}
+.hang{display:flex;align-items:baseline}
+.num{flex:none;width:68px;margin-left:-96px;margin-right:28px;text-align:right;font-size:15px;font-style:normal;font-weight:500;letter-spacing:.04em;color:#6B6862;white-space:nowrap}
+
+/* about: hero */
+.hero{display:grid;grid-template-columns:minmax(0,640px) minmax(0,340px);column-gap:80px;margin-top:72px}
+.hero-head{grid-column:1;grid-row:1}
+.hero-body{grid-column:1;grid-row:2}
+.portrait{grid-column:2;grid-row:1 / span 2;margin:8px 0 0}
+.frame{border:1px solid #DDD7CB;display:flex;align-items:center;justify-content:center;text-align:center;font-size:15px;line-height:1.25;color:#6B6862;padding:0 6px}
+.portrait .frame{width:300px;aspect-ratio:4 / 5}
+.name{font-size:60px;line-height:1.08;font-weight:400;letter-spacing:-.01em;margin:14px 0 30px;font-variant-numeric:lining-nums}
+.bio p + p{margin-top:16px}
+.status{font-style:italic;margin-top:22px}
+.main-link{font-size:25px;line-height:1.3;margin-top:30px}
+.quiet-links{display:flex;flex-wrap:wrap;gap:4px 12px;list-style:none;margin:12px 0 0;padding:0;font-size:15px;line-height:1.6}
+.site .quiet-links a,.site .foot a{text-decoration:none}
+.site .quiet-links a:hover,.site .foot a:hover{text-decoration:underline}
+
+.block{margin-top:72px}
+.facts{margin-top:64px;border-top:1px solid #DDD7CB}
+.fact{display:grid;grid-template-columns:132px minmax(0,1fr);column-gap:32px;align-items:baseline;padding:14px 0;border-bottom:1px solid #DDD7CB}
+.tools{font-size:15px;line-height:1.6}
+.news{list-style:none;margin:18px 0 0;padding:0}
+.news li{display:grid;grid-template-columns:110px minmax(0,1fr);column-gap:24px;align-items:baseline;padding:14px 0;border-top:1px solid #DDD7CB}
+.news li:first-child{border-top:0}
+.date{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:#6B6862}
+.more{margin-top:28px}
+
+/* publication entry */
+.pubs{margin-top:18px}
+.pub{display:grid;grid-template-columns:132px minmax(0,1fr);column-gap:32px;padding:28px 0;border-top:1px solid #DDD7CB}
+.badge{display:block;width:100%;padding:8px 6px;background:#E4EDE7;color:#1F4D3A;font-size:15px;font-weight:500;line-height:1.2;letter-spacing:.07em;text-transform:uppercase;text-align:center;border-radius:0}
+.thumb{width:132px;height:88px;margin-top:12px}
+.pub-body{max-width:780px}
+.pub-title{font-size:21px;line-height:1.35;font-weight:400;margin:0}
+.pub-authors{font-size:19px;line-height:1.45;margin-top:6px}
+.pub-authors b{font-weight:600}
+.pub-venue{font-size:19px;line-height:1.45;color:#4A4844;margin-top:2px}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.btn{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border:1px solid #DDD7CB;border-radius:0;background:transparent;color:#1F4D3A;font-size:15px;font-weight:500;line-height:1;cursor:pointer}
+.site a.btn{text-decoration:none}
+.btn:hover{border-color:#1F4D3A;color:#1F4D3A}
+.bib{margin-top:14px;padding:16px 20px;background:#E4EDE7;color:#1A1A1A;font-size:15px;line-height:1.6;overflow-x:auto}
+.bib div{white-space:pre}
+.year{font-size:22px;line-height:1.3;font-weight:400;letter-spacing:.06em;color:#4A4844;margin:40px 0 12px}
+
+/* research */
+.page-title{font-size:44px;line-height:1.1;font-weight:400;margin:72px 0 0}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:48px;margin-top:36px;padding:28px 0;border-top:1px solid #DDD7CB;border-bottom:1px solid #DDD7CB}
+.stat-n{font-size:46px;line-height:1.1;color:#1F4D3A;font-variant-numeric:lining-nums}
+.stat-l{font-size:15px;line-height:1.45;color:#4A4844;margin-top:8px}
+.sec{margin-top:96px}
+.head{font-size:38px;line-height:1.15;font-weight:400;margin:14px 0 20px;max-width:760px}
+.intro{max-width:640px}
+.finding{margin-top:44px}
+.finding h3{font-size:25px;line-height:1.3;font-style:italic;font-weight:400;margin:0 0 8px}
+.pair{display:grid;grid-template-columns:minmax(0,640px) minmax(0,340px);column-gap:80px;align-items:baseline}
+.note{font-size:17px;line-height:1.45;color:#4A4844}
+.lead h3{font-size:30px}
+.lead p{font-size:23px;line-height:1.45;max-width:640px}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:96px}
+.ruled{margin-top:48px;padding-bottom:36px;border-bottom:1px solid #DDD7CB}
+.thesis{max-width:640px;color:#4A4844}
+.closing{font-size:25px;line-height:1.4;max-width:760px}
+
+/* footer */
+.foot{margin-top:96px;padding:28px 0 56px;border-top:1px solid #DDD7CB;font-size:15px;line-height:1.6}
+.foot-links{display:flex;flex-wrap:wrap;gap:4px 12px;list-style:none;margin:0;padding:0}
+.foot-meta{margin-top:8px;color:#6B6862}
+
+/* phone and narrow windows */
+@media (max-width: 899px){
+.site-in{font-size:18px;padding:0 24px}
+.wrap{padding-left:0}
+.bar{padding:14px 0}
+.bar-links{display:none}
+.menu-btn{display:inline-flex}
+.menu-panel{display:block}
+.label,.num,.date,.badge,.btn,.tools,.stat-l,.bib,.quiet-links,.foot,.frame{font-size:16px}
+.hang{display:block}
+.num{display:inline;width:auto;margin:0 10px 0 0}
+.hero{display:block;margin-top:40px}
+.name{font-size:40px;margin:12px 0 24px}
+.portrait{margin:0 0 28px}
+.portrait .frame{width:220px}
+.main-link{font-size:22px}
+.quiet-links a,.foot-links a{display:inline-block;padding:8px 0}
+.block{margin-top:56px}
+.facts{margin-top:48px}
+.fact{display:block;padding:16px 0}
+.fact .label{margin-bottom:4px}
+.news li{display:block}
+.news .date{display:block;margin-bottom:2px}
+.pub{display:block}
+.badge{width:132px}
+.thumb{margin-bottom:16px}
+.badge + .pub-body{margin-top:14px}
+.pub-title{font-size:20px}
+.pub-authors,.pub-venue{font-size:18px}
+.btn{min-height:44px;padding:0 16px}
+.bib{padding:14px 16px}
+.page-title{font-size:34px;margin-top:40px}
+.stats{display:block;padding:0;margin-top:24px}
+.stat{display:grid;grid-template-columns:124px minmax(0,1fr);column-gap:16px;align-items:baseline;padding:16px 0;border-top:1px solid #DDD7CB}
+.stat:first-child{border-top:0}
+.stat-n{font-size:36px}
+.stat-l{margin-top:0}
+.sec{margin-top:64px}
+.head{font-size:28px;line-height:1.2;margin:10px 0 16px}
+.finding{margin-top:36px}
+.finding h3{font-size:22px}
+.pair{display:block}
+.note{margin-top:12px}
+.lead h3{font-size:24px}
+.lead p{font-size:20px}
+.duo{display:block}
+.closing{font-size:21px}
+.ruled{margin-top:40px;padding-bottom:28px}
+.foot{margin-top:72px;padding:20px 0 40px}
+.foot-links{gap:0 12px}
+}
+
+.pub-side{min-width:0}
+.pub-side .thumb{display:block;width:132px;height:88px;margin-top:12px;border:1px solid #DDD7CB;background:#fff;object-fit:contain}
+.credit{margin-top:6px;font-family:'Libre Franklin',sans-serif;font-size:15px;line-height:1.4;color:#6B6862}
+.site .credit a{color:#6B6862;text-decoration:none}.site .credit a:hover{text-decoration:underline}
+@media (max-width:899px){.credit{font-size:16px}}
+.badge{text-transform:none;letter-spacing:.03em}
+.bib{margin:14px 0 0;font-family:'Libre Franklin',sans-serif;white-space:pre-wrap;overflow-wrap:anywhere}
+.abs{margin-top:14px;padding:16px 20px;border-left:2px solid #E4EDE7}
+.abs p{font-size:18px;line-height:1.55;color:#1A1A1A}
+.portrait img{display:block;width:300px;height:auto;aspect-ratio:4 / 5;object-fit:cover}
+#menu[hidden]{display:none}
+.menu-btn[aria-expanded="true"]{border-color:#1F4D3A}
+a:focus-visible,button:focus-visible{outline:2px solid #1F4D3A;outline-offset:3px}
+@media (max-width:899px){.portrait img{width:220px}.abs p{font-size:17px}}
+@media (min-width:900px){#menu{display:none}}
+@media print{.bar,.menu-btn,#menu,.btns{display:none}.bib[hidden],.abs[hidden]{display:none}a{color:#1A1A1A}}
+</style>
+</head>
+<body>
+<div class="site">
+<div class="site-in">
+<div class="wrap">
+<div class="measure">
+<header>
+<div class="bar">
+<a class="bar-name" href="/">Yusuf Suleiman Tahir</a>
+<nav aria-label="Pages"><ul class="bar-links">
+<li><a href="/">About</a></li>
+<li class="dot" aria-hidden="true">·</li>
+<li><a href="/research/">Research</a></li>
+<li class="dot" aria-hidden="true">·</li>
+<li><a href="/projects/">Projects</a></li>
+<li class="dot" aria-hidden="true">·</li>
+<li><a href="/cv/">CV</a></li>
+</ul></nav>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</div>
+<nav id="menu" aria-label="Pages menu" hidden><ul class="menu-panel">
+<li><a href="/">About</a></li>
+<li><a href="/research/">Research</a></li>
+<li><a href="/projects/">Projects</a></li>
+<li><a href="/cv/">CV</a></li>
+</ul></nav>
+</header>
+</div>
+<main>
+<h1 class="page-title">News</h1>
+<section class="block measure">
+<ul class="news">
+<li><span class="date">Dec 2026</span><p>Released the code for FV-EffResNet and my finger vein spoof detector on GitHub.</p></li>
+<li><span class="date">Nov 2026</span><p>An offline field operations system I built went into daily use at a grain logistics company in Zaria.</p></li>
+<li><span class="date">Aug 2026</span><p>Completed my PhD at Universiti Sains Malaysia.</p></li>
+<li><span class="date">Jun 2026</span><p>My finger vein spoof detection paper was accepted by the <i>International Journal of Biometrics</i>.</p></li>
+<li><span class="date">Jan 2026</span><p>Founded Fattah Labs Ltd in Kaduna.</p></li>
+<li><span class="date">Sep 2025</span><p>Joined the Institute of Islamic Understanding Malaysia (<span class="sc">IKIM</span>) as a part-time research assistant.</p></li>
+</ul>
+</section>
+</main>
+<div class="measure">
+<footer class="foot">
+<ul class="foot-links">
+<li><a href="mailto:yutaone1@gmail.com">yutaone1@gmail.com</a></li><li aria-hidden="true" class="dot">·</li>
+<li><a href="https://scholar.google.com/citations?user=WA9rmeIAAAAJ&amp;hl=en">Google Scholar</a></li><li aria-hidden="true" class="dot">·</li>
+<li><a href="https://orcid.org/0009-0002-2190-1468">ORCID</a></li><li aria-hidden="true" class="dot">·</li>
+<li><a href="https://www.linkedin.com/in/yusufsuleimantahir/">LinkedIn</a></li><li aria-hidden="true" class="dot">·</li>
+<li><a href="https://github.com/YusufSuleimanTahir">GitHub</a></li><li aria-hidden="true" class="dot">·</li>
+<li><a href="https://fattahlabs.com">fattahlabs.com</a></li>
+</ul>
+<p class="foot-meta">Yusuf Suleiman Tahir · Kaduna, Nigeria · Last updated December 2026</p>
+</footer>
+</div>
+</div>
+</div>
+</div>
+<script>
+(function(){
+var b=document.querySelector('.menu-btn'),m=document.getElementById('menu');
+b.addEventListener('click',function(){var o=m.hidden;m.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false')});
+document.querySelectorAll('.btns button[aria-controls]').forEach(function(x){
+x.addEventListener('click',function(){var t=document.getElementById(x.getAttribute('aria-controls')),o=t.hidden;
+t.hidden=!o;x.setAttribute('aria-expanded',o?'true':'false')})});
+})();
+</script>
+</body>
+</html>
